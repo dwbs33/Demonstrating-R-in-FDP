@@ -1,0 +1,13 @@
+package:
+  name: '{{ PACKAGE_NAME }}'
+  version: '{{ PACKAGE_VERSION }}'
+source:
+  path: ../src
+requirements:
+  run:
+  - ipykernel
+  - pip
+  - foundry-transforms-lib-python
+  - pandas
+  - foundry-platform-sdk
+  - foundry-transforms-lib-r
